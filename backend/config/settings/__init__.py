@@ -1,0 +1,1 @@
+"""LMS Django settings package."""

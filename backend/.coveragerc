@@ -1,0 +1,11 @@
+[run]
+branch = True
+source = .
+omit =
+    */migrations/*
+    */tests.py
+    */.venv/*
+
+[report]
+show_missing = True
+
